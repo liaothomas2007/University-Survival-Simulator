@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4543692839606857633
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4909095801075477057}
+  - component: {fileID: -3379244691241012956}
+  - component: {fileID: 8531247197352472731}
+  - component: {fileID: -3182351231747029469}
+  - component: {fileID: 1831030148603315646}
+  - component: {fileID: 2778931116623418832}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4909095801075477057
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4543692839606857633}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.7, y: -0.17, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-3379244691241012956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4543692839606857633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67617d4c63f2cfb48b02607f1a6365f5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocationManager
+--- !u!114 &8531247197352472731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4543692839606857633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: acbc574c3cc13144f8ad9057079b0d47, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuManager
+--- !u!114 &-3182351231747029469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4543692839606857633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 404fd04a983098a48bf220f95a97eba4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIManager
+  staminaText: {fileID: 0}
+  stressText: {fileID: 0}
+  progressText: {fileID: 0}
+  moneyText: {fileID: 0}
+  progressSlider: {fileID: 0}
+  strengthText: {fileID: 0}
+  charismaText: {fileID: 0}
+  fitnessText: {fileID: 0}
+  willpowerText: {fileID: 0}
+  intelligenceText: {fileID: 0}
+  luckText: {fileID: 0}
+  strengthModText: {fileID: 0}
+  intelligenceModText: {fileID: 0}
+  fitnessModText: {fileID: 0}
+  charismaModText: {fileID: 0}
+  willpowerModText: {fileID: 0}
+  luckModText: {fileID: 0}
+  timeText: {fileID: 0}
+  locationText: {fileID: 0}
+  sceneLocationName: "\u672A\u547D\u540D\u5730\u9EDE"
+  floatingTextPrefab: {fileID: 0}
+--- !u!114 &1831030148603315646
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4543692839606857633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5fdddb698466144ebefe26ceaf7f063, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DiceRollUI
+  dicePanel: {fileID: 0}
+  titleText: {fileID: 0}
+  diceText: {fileID: 0}
+  resultText: {fileID: 0}
+  acceptButton: {fileID: 0}
+  rerollButton: {fileID: 0}
+--- !u!114 &2778931116623418832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4543692839606857633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea5faf9e1f9889647823828ab89f6568, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ExamMiniGameUI
+  miniGamePanel: {fileID: 0}
+  instructionText: {fileID: 0}
+  memoryButtons: []
+  normalColor: {r: 1, g: 1, b: 1, a: 1}
+  highlightColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}

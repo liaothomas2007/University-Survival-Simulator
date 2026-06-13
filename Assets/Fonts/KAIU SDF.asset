@@ -1,0 +1,298 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &-5134408059002213321
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: KAIU Atlas Material
+  m_Shader: {fileID: 4800000, guid: 68e6db2ebdc24f95958faec2be5558d6, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Cube:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FaceTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 9092008615054519794}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OutlineTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Ambient: 0.5
+    - _Bevel: 0.5
+    - _BevelClamp: 0
+    - _BevelOffset: 0
+    - _BevelRoundness: 0
+    - _BevelWidth: 0
+    - _BumpFace: 0
+    - _BumpOutline: 0
+    - _ColorMask: 15
+    - _CullMode: 0
+    - _Diffuse: 0.5
+    - _FaceDilate: 0
+    - _FaceUVSpeedX: 0
+    - _FaceUVSpeedY: 0
+    - _GlowInner: 0.05
+    - _GlowOffset: 0
+    - _GlowOuter: 0.05
+    - _GlowPower: 0.75
+    - _GradientScale: 10
+    - _LightAngle: 3.1416
+    - _MaskSoftnessX: 0
+    - _MaskSoftnessY: 0
+    - _OutlineSoftness: 0
+    - _OutlineUVSpeedX: 0
+    - _OutlineUVSpeedY: 0
+    - _OutlineWidth: 0
+    - _PerspectiveFilter: 0.875
+    - _Reflectivity: 10
+    - _ScaleRatioA: 0.9
+    - _ScaleRatioB: 0.73125
+    - _ScaleRatioC: 0.73125
+    - _ScaleX: 1
+    - _ScaleY: 1
+    - _ShaderFlags: 0
+    - _Sharpness: 0
+    - _SpecularPower: 2
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _TextureHeight: 4096
+    - _TextureWidth: 4096
+    - _UnderlayDilate: 0
+    - _UnderlayOffsetX: 0
+    - _UnderlayOffsetY: 0
+    - _UnderlaySoftness: 0
+    - _VertexOffsetX: 0
+    - _VertexOffsetY: 0
+    - _WeightBold: 0.75
+    - _WeightNormal: 0
+    m_Colors:
+    - _ClipRect: {r: -32767, g: -32767, b: 32767, a: 32767}
+    - _EnvMatrixRotation: {r: 0, g: 0, b: 0, a: 0}
+    - _FaceColor: {r: 1, g: 1, b: 1, a: 1}
+    - _GlowColor: {r: 0, g: 1, b: 0, a: 0.5}
+    - _MaskCoord: {r: 0, g: 0, b: 32767, a: 32767}
+    - _OutlineColor: {r: 0, g: 0, b: 0, a: 1}
+    - _ReflectFaceColor: {r: 0, g: 0, b: 0, a: 1}
+    - _ReflectOutlineColor: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecularColor: {r: 1, g: 1, b: 1, a: 1}
+    - _UnderlayColor: {r: 0, g: 0, b: 0, a: 0.5}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c1514a6bd24e1e882cebbe1904ce04, type: 3}
+  m_Name: KAIU SDF
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TMP_FontAsset
+  m_Version: 1.1.0
+  m_FaceInfo:
+    m_FaceIndex: 0
+    m_FamilyName: DFKai-SB
+    m_StyleName: Regular
+    m_PointSize: 163
+    m_Scale: 1
+    m_UnitsPerEM: 1024
+    m_LineHeight: 195.47266
+    m_AscentLine: 130.52734
+    m_CapLine: 114
+    m_MeanLine: 75
+    m_Baseline: 0
+    m_DescentLine: -32.472656
+    m_SuperscriptOffset: 130.52734
+    m_SuperscriptSize: 0.5
+    m_SubscriptOffset: -32.472656
+    m_SubscriptSize: 0.5
+    m_UnderlineOffset: -21.489258
+    m_UnderlineThickness: 7.9589844
+    m_StrikethroughOffset: 30
+    m_StrikethroughThickness: 7.9589844
+    m_TabWidth: 82
+  m_Material: {fileID: -5134408059002213321}
+  m_SourceFontFileGUID: e92da3b2826fbbc4ea3e9cf74902b3a9
+  m_CreationSettings:
+    sourceFontFileName: 
+    sourceFontFileGUID: e92da3b2826fbbc4ea3e9cf74902b3a9
+    faceIndex: 0
+    pointSizeSamplingMode: 0
+    pointSize: 163
+    padding: 9
+    paddingMode: 2
+    packingMode: 0
+    atlasWidth: 4096
+    atlasHeight: 4096
+    characterSetSelectionMode: 8
+    characterSequence: "0123456789\r\nABCDEFGHIJKLMNOPQRSTUVWXYZ\r\nabcdefghijklmnopqrstuvwxyz\r\n+-*/=><%&$()[]{}\u3010\u3011\u300C\u300D\u300E\u300F\u300A\u300B\uFF01\uFF1F\uFF0C\u3002\uFF1A\uFF1B\u3001\r\n\r\n\u529B\u91CF\u667A\u5546\u667A\u529B\u9B45\u529B\u9AD4\u8CEA\u610F\u5FD7\u5E78\u904B\u7CBE\u529B\u58D3\u529B\u91D1\u9322\u5730\u9EDE\u505A\u4E8B\u80CC\u5305\u6EAB\u7FD2\u6D88\u8017\u91CD\u9AB0\u5269\u9918\u63A5\u53D7\u7D50\u679C\u5224\u5B9A\u6210\u529F\u5931\u6557\u96E3\u5EA6\u9AB0\u9762\u52A0\u503C\u6E1B\u503C\u7E3D\u548C\u9580\u6ABB\u671F\u4E2D\u6E2C\u9A57\u671F\u672B\u6700\u7D42\u5927\u8003\u6210\u7E3E\u901A\u77E5\u55AE\u6B7B\u7576\u6B50\u8DB4\u4E8C\u4E00\u9032\u5EA6\r\n\r\n\u5BBF\u820D\u5716\u66F8\u9928\u6559\u5BA4\u98DF\u5802\u9AD4\u80B2\u9928\u793E\u5718\u66F8\u684C\u524D\u82E6\u8B80\u6311\u71C8\u591C\u6230\u653E\u9B06\u4F11\u606F\u4E0A\u5E8A\u7761\u89BA\u627E\u4F4D\u7F6E\u5543\u8AB2\u672C\u770B\u8AB2\u5916\u66F8\u501F\u66F8\u9084\u66F8\u5C08\u5FC3\u807D\u8AB2\u8AB2\u5802\u81EA\u7FD2\u73A9\u624B\u6A5F\u5403\u98EF\u6392\u73ED\u6253\u5DE5\u71B1\u8840\u6253\u7403\u760B\u72C2\u5065\u8EAB\u770B\u773C\u7CBE\u9748\u4E0A\u793E\u8AB2\u804A\u5929\u81EA\u4E3B\u7DF4\u7FD2\r\n\r\n\u7CBE\u795E\u5D29\u6F70\u4F11\u5B78\u9000\u5834\u671F\u672B\u6B7B\u7576\u6158\u906D\u4E8C\u4E00\u9A5A\u96AA\u6B50\u8DB4\u5E73\u5B89\u7D50\u696D\u66F8\u5377\u734E\u5F97\u4E3B\u5B8C\u7F8E\u901A\u95DC\u7761\u89BA\u63DB\u65E5\u73FE\u5728\u662F\u7B2C\u5929\u7D50\u675F\u5BE9\u5224\u628A\r\n\r\n\u592A\u7D2F\u4E86\u5B57\u90FD\u9ECF\u5728\u4E00\u8D77\u8ACB\u5148\u4F11\u606F\u63DB\u65E5\u66F8\u5305\u88E1\u7684\u53C3\u8003\u66F8\u767C\u63EE\u4F5C\u7528\u4ECA\u5929\u6548\u7387\u5927\u5E45\u63D0\u5347\u5927\u6210\u529F\u5BA4\u53CB\u6253\u74E6\u5E72\u64FE\u5927\u558A\u7A81\u7834\u81EA\u6211\u9032\u5EA6\u5927\u8E8D\u9032\u8B80\u61C2\u8271\u6F80\u7406\u8AD6\u589E\u52A0\u50AC\u7720\u8853\u767C\u52D5\u6C92\u5438\u6536\u5230\u4EC0\u9EBC\u77E5\u8B58\u6253\u7FFB\u6C34\u7B46\u8A18\u639B\u96F6\u5FC3\u614B\u70B8\u88C2\u5FEB\u716E\u934B\u6CE1\u9EB5\u5403\u98FD\u8EBA\u5E73\u8EAB\u5FC3\u8212\u66A2\u665A\u5B89\u597D\u597D\u6EFF\u8840\u5FA9\u6D3B\u5DF2\u7D93\u5F88\u665A\u76F4\u63A5\u5230\u9054\u65B0\u627E\u500B\u5B89\u975C\u4F4D\u7F6E\u958B\u59CB\u6311\u4E00\u672C\u793E\u6703\u5B78\u8207\u8AC7\u5410\u76F8\u95DC\u53EB\u751A\u9EBC\u5E95\u5C64\u908F\u8F2F\u5411\u6AC3\u6AAF\u767B\u8A18\u8ACB\u5728\u7D50\u675F\u524D\u6B78\u9084\u5426\u5247\u6703\u6709\u903E\u671F\u7F70\u6B3E\u5C07\u5B8C\u597D\u5730\u7D66\u5750\u5728\u524D\u6392\u8A8D\u771F\u8AB2\u696D\u540C\u5B78\u4E82\u53EB\u6BBA\u4E0D\u77E5\u6240\u63AA\u5FAE\u5E45\u964D\u4F4E\u6524\u958B\u81EA\u5DF1\u908A\u807D\u908A\u85CF\u8D77\u4F86\u5237\u4EAB\u7528\u7F8E\u5473\u5348\u9910\u809A\u5B50\u9084\u98FD\u8457\u5462\u4E00\u5929\u53EA\u80FD\u5403\u4E00\u6B21\u660E\u5929\u518D\u4F86\u4E0D\u8DB3\u6C92\u529B\u8D70\u5230\u642C\u91CD\u7269\u9806\u5229\u8CFA\u53D6\u7D93\u9A57\u624B\u5FD9\u8173\u4E82\u7D2F\u58DE\u9023\u62FF\u4E0D\u7A69\u904B\u52D5\u8868\u73FE\u512A\u79C0\u9AD8\u7D05\u5229\u5F37\u884C\u62C9\u50B7\u808C\u8089\u6210\u6548\u986F\u8457\u770B\u53F0\u6B23\u8CDE\u5E25\u54E5\u7F8E\u5973\u773C\u775B\u5FEB\u9589\u6839\u672C\u6E05\u662F\u8AB0\u7372\u5F97\u96A8\u6A5F\u5C6C\u6027\u8046\u807D\u8B1B\u89E3\u807D\u61C2\u592A\u7A0D\u5FAE\u793E\u54E1\u9592\u804A\u793E\u4EA4\u975E\u5E38\u6295\u6A5F\u5C37\u5C2C\u4F46\u4E5F\u7B97\u6DF7\u81C9\u719F\u7368\u81EA\u4E00\u4EBA\u72C2\u7DF4\u6280\u5DE7\u53D7\u50B7\u5B8C\u7F8E\u8CEA\u98DB\u8E8D\u4E3B\u7CBE\u9032\u6558\u4E8B\u6514\u622A\u672C\u5802\u88AB\u5C0F\u8003\u7A81\u8972\u539F\u5B9A\u63D2\u66F2\u66AB\u4E0D\u89F8\u767C\u8EAB\u4E0A\u5DF2\u7D93\u6C92\u6839\u672C\u662F\u8981\u73A9\u5BB6\u9078\u64C7\u767C\u751F\u932F\u8AA4\u627E\u8CC7\u6599\u6700\u7D42\u8A55\u8A9E\u99D5\u99AD\u5927\u5B78\u751F\u6D3B\u6559\u6388\u5C0D\u4F60\u8B9A\u4E0D\u7D55\u53E3\u61C9\u4ED8\u8003\u8A66\u4E0B\u5B78\u671F\u91CD\u4FEE\u5E6B\u6C89\u91CD\u4EBA\u969B\u6DF1\u591C\u6253\u5305\u884C\u674E\u96E2\u958B\u907A\u61BE\u843D\u5E55\u5E73\u5E38\u88DC\u9F4A\u6210\u7E3E\u55AE\u76F4\u6416\u982D\u904E\u7A0B\u8DCC\u8DCC\u649E\u649E\u52C9\u5F37\u5B88\u4F4F\u5B78\u5206\u9019\u5C31\u662F\u771F\u5BE6\u65E5\u5E38\u5427\u7121\u61C8\u53EF\u64CA\u6EFF\u5206\u767C\u63EE\u4E0D\u50C5\u62FF\u4E0B\u5168\u73ED\u7B2C\u4E00\u7CFB\u4E0A\u734E\u5B78\u91D1\u91CD\u65B0\u8FD4\u56DE\u4E3B\u9078\u55AE\u518D\u8B80\u4E00\u6B21\u6E96\u5099\u56B4\u91CD\u8B66\u544A\u5F37\u5236\u4E2D\u65B7\u8DF3\u8F49\u756B\u9762\u6AA2\u67E5\u7576\u524D\u5834\u666F\u8003\u524D\u62B1\u4F5B\u8173\u79D2\u5167\u72C2\u9EDE\u6309\u9215\u6B21\u4EE5\u4E0A\u7372\u5F97\u52A0\u6210\u5269\u9918\u6642\u9593\u9EDE\u64CA\u6B21\u6578\u6CE8\u610F\u770B\u8A18\u4F4F\u767C\u5149\u7684\u9806\u5E8F\u63DB\u4F60\u4E86\u8ACB\u6309\u7167\u8A18\u61B6\u529B\u8D85\u7FA4\u8166\u888B\u7A81\u7136\u7A7A\u767D"
+    referencedFontAssetGUID: d34ecd998865bed439a2d580ee1258b1
+    referencedTextAssetGUID: eb5cde781d252c3458a7b92b2c2ed74a
+    fontStyle: 0
+    fontStyleModifier: 0
+    renderMode: 4165
+    includeFontFeatures: 0
+  m_SourceFontFile: {fileID: 12800000, guid: e92da3b2826fbbc4ea3e9cf74902b3a9, type: 3}
+  m_SourceFontFilePath: 
+  m_AtlasPopulationMode: 1
+  InternalDynamicOS: 0
+  m_GlyphTable: []
+  m_CharacterTable: []
+  m_AtlasTextures:
+  - {fileID: 9092008615054519794}
+  m_AtlasTextureIndex: 0
+  m_IsMultiAtlasTexturesEnabled: 0
+  m_GetFontFeatures: 1
+  m_ClearDynamicDataOnBuild: 1
+  m_AtlasWidth: 4096
+  m_AtlasHeight: 4096
+  m_AtlasPadding: 9
+  m_AtlasRenderMode: 4165
+  m_UsedGlyphRects: []
+  m_FreeGlyphRects:
+  - m_X: 0
+    m_Y: 0
+    m_Width: 4095
+    m_Height: 4095
+  m_FontFeatureTable:
+    m_MultipleSubstitutionRecords: []
+    m_LigatureSubstitutionRecords: []
+    m_GlyphPairAdjustmentRecords: []
+    m_MarkToBaseAdjustmentRecords: []
+    m_MarkToMarkAdjustmentRecords: []
+  m_ShouldReimportFontFeatures: 0
+  m_FallbackFontAssetTable: []
+  m_FontWeightTable:
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  fontWeights: []
+  normalStyle: 0
+  normalSpacingOffset: 0
+  boldStyle: 0.75
+  boldSpacing: 7
+  italicStyle: 35
+  tabSize: 10
+  m_fontInfo:
+    Name: 
+    PointSize: 0
+    Scale: 0
+    CharacterCount: 0
+    LineHeight: 0
+    Baseline: 0
+    Ascender: 0
+    CapHeight: 0
+    Descender: 0
+    CenterLine: 0
+    SuperscriptOffset: 0
+    SubscriptOffset: 0
+    SubSize: 0
+    Underline: 0
+    UnderlineThickness: 0
+    strikethrough: 0
+    strikethroughThickness: 0
+    TabWidth: 0
+    Padding: 0
+    AtlasWidth: 0
+    AtlasHeight: 0
+  m_glyphInfoList: []
+  m_KerningTable:
+    kerningPairs: []
+  fallbackFontAssets: []
+  atlas: {fileID: 0}
+--- !u!28 &9092008615054519794
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: KAIU SDF Atlas
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 1
+  m_Height: 1
+  m_CompleteImageSize: 1
+  m_MipsStripped: 0
+  m_TextureFormat: 1
+  m_MipCount: 1
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 1
+  _typelessdata: 00
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/GameOverScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/StartMenu.unity
+    guid: 1e19a482421655245b17f020893416ec
+  - enabled: 1
+    path: Assets/Scenes/test_ui.unity
+    guid: 211533287fb28a9489ac4e352de9b4ce
+  - enabled: 1
+    path: "Assets/Scenes/\u5716\u66F8\u9928test_ui.unity"
+    guid: 8986e46a9dcd4a44895da75df86e0c91
+  - enabled: 1
+    path: "Assets/Scenes/\u6559\u5BA4test_ui_1.unity"
+    guid: 9621ca3e394d98144aeda33123365921
+  - enabled: 1
+    path: "Assets/Scenes/\u793E\u5718\u6559\u5BA4test_ui.unity"
+    guid: 77653bc6b8277a34f98c3f56dd10a782
+  - enabled: 1
+    path: "Assets/Scenes/\u98DF\u5802test_ui.unity"
+    guid: ef9ccdf77ae3a6f4b8719fb6aa1f6a89
+  - enabled: 1
+    path: "Assets/Scenes/\u8FA6\u516C\u5BA4test_ui.unity"
+    guid: c994fa0575eb4564fab99a8fef9dd273
+  - enabled: 1
+    path: "Assets/Scenes/\u9AD4\u80B2\u9928test_ui.unity"
+    guid: c8e638b50aaed5148b09f0c5dcc6b0dc
+  - enabled: 1
+    path: Assets/Scenes/ShopScenes.unity
+    guid: 5dcd8919aa46e6142885272261f1932b
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

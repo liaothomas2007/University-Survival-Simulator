@@ -1,0 +1,4 @@
+repository "大學模擬器(程設期末專案)/大學模擬器(程設期末專案)@33262270189082@cloud"
+  path "/"
+    br "/main"
+    co "/main"
